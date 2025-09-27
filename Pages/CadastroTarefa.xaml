@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Agenda.Pages.CadastroTarefa"
+             Title="Cadastro de Tarefa"
+             BackgroundColor="#F8F9FA">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20">
+
+            <!-- Cabeçalho -->
+            <Label Text="Cadastro de Tarefa"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="#2C3E50"
+                   HorizontalOptions="Center" />
+
+            <!-- Campo: Nome da Tarefa -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Tarefa"
+                       FontAttributes="Bold"
+                       TextColor="#34495E"/>
+                <Entry x:Name="TarefaEntry"
+                       Placeholder="Digite a tarefa"
+                       PlaceholderColor="Gray"
+                       BackgroundColor="White"
+                       TextColor="Black"
+                       HeightRequest="45"
+                       Margin="0,0,0,10"
+                       />
+            </VerticalStackLayout>
+
+            <!-- Campo: Descrição -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Descrição da Tarefa"
+                       FontAttributes="Bold"
+                       TextColor="#34495E"/>
+                <Editor x:Name="DescEntry"
+                        Placeholder="Digite a descrição"
+                        PlaceholderColor="Gray"
+                        BackgroundColor="White"
+                        TextColor="Black"
+                        HeightRequest="100"
+                        Margin="0,0,0,10"
+                        
+                        AutoSize="TextChanges"/>
+            </VerticalStackLayout>
+
+            <!-- Botões -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="15" Margin="0,20,0,0">
+                <Button Grid.Column="0"
+                        Text="Salvar"
+                        BackgroundColor="#27AE60"
+                        TextColor="White"
+                        CornerRadius="8"
+                        HeightRequest="50"
+                        Clicked="SalvarButton_Clicked"/>
+
+                <Button Grid.Column="1"
+                        Text="Voltar"
+                        BackgroundColor="#E74C3C"
+                        TextColor="White"
+                        CornerRadius="8"
+                        HeightRequest="50"
+                        Clicked="VoltarButton_Clicked" />
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+<!--<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Agenda.Pages.CadastroTarefa"
+             Title="CadastroTarefa">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="10" Padding="20">
+
+            
+            <Label Text="Tarefa" />
+            <Entry x:Name="TarefaEntry" Placeholder="Tarefa a ser Executada" />
+
+            <Label Text="Descrição da Tarefa" />
+            <Entry x:Name="DescEntry" Placeholder="Descrição da Tarefa" />
+            
+            
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10" Margin="0,20,0,0">
+                <Button Grid.Column="0" Text="Salvar" Clicked="SalvarButton_Clicked" />
+           
+            </Grid>
+
+
+
+            <CollectionView ItemsSource="{Binding Tarefas }" Margin="0,30,0,0" HeightRequest="300">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <StackLayout Padding="10">
+                            <Label Text="{Binding nome}" FontSize="20" />
+                            <Label Text="{Binding desc}" FontSize="14" TextColor="Gray" />
+                        </StackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>-->

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Agenda.Pages.Tela"
+             Title="Tela">
+    <ScrollView>
+        <VerticalStackLayout Spacing="30" Padding="30" VerticalOptions="Center">
+
+            <Image 
+                Source="agenda.png"
+                HeightRequest="100"
+                WidthRequest="100"
+                HorizontalOptions="Center" />
+
+            <Label 
+                Text="Agenda de Tarefas"
+                FontSize="32"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="#333"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <!-- Botão de Cadastro -->
+            <Button
+                x:Name="CadastroBtn"
+                Text="Ir para Cadastro de Tarefa"
+                Clicked="Proxima_Clicked"
+                BackgroundColor="#007AFF"
+                TextColor="White"
+                FontAttributes="Bold"
+                CornerRadius="8"
+                HeightRequest="50"
+                HorizontalOptions="Fill" />
+
+            <!-- Botão de Listagem -->
+            <Button
+                Text="Listar Tarefas"
+                Clicked="ListarButton_Clicked"
+                BackgroundColor="#34C759"
+                TextColor="White"
+                FontAttributes="Bold"
+                CornerRadius="8"
+                HeightRequest="50"
+                HorizontalOptions="Fill" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
